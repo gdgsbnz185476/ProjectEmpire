@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# VS Code
+.vscode/
+
+# Xcode
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+
+# Logs
+*.log
